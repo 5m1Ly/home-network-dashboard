@@ -1,0 +1,318 @@
+local sources = {
+    ["hqporner.com"] = {"88.208.35.41"}
+}
+
+for domain, ips in next, sources do
+    for _, ip in ipairs(ips) do
+        if pinfo.cols['dst'] == ip then
+            pinfo.cols['dst'] = ("%s | %s"):format(domain, ip)
+        end
+        if pinfo.cols['src'] == ip then
+            pinfo.cols['src'] = ("%s | %s"):format(domain, ip)
+        end
+    end
+end
+
+
+wtap_encaps	{table}
+set_filter	function: 00007FFFED12FB40
+H225_STATUS	9
+getmetatable	function: 00007FF84E604380
+H225_SETUP	0
+ENC_VARINT_SDNV	16
+ENC_TIME_MSECS	20
+math	{table}
+ENC_ISO_8601_DATE_TIME_BASIC	1048576
+get_filter	function: 00007FFFED12F1A0
+ENC_ISO_8859_6	20
+pcall	function: 00007FF84E604F30
+_VERSION	Lua 5.4
+ENC_ISO_8859_5	18
+MENU_ANALYZE_CONVERSATION_FILTER	1
+MENU_STAT_RESPONSE_TIME	6
+PI_UNDECODED	83886080
+FileHandler	{table}
+wtap	{table}
+PI_SEQUENCE	33554432
+P2P_DIR_SENT	0
+coroutine	{table}
+ENC_ISO_8859_8	24
+MENU_STAT_UNSORTED	2
+Struct	{table}
+ENC_ISO_8601_TIME	131072
+ENC_WINDOWS_1252	58
+MENU_STAT_ENDPOINT	5
+ENC_RFC_822	262144
+Pref	{table}
+MENU_TELEPHONY_SCTP	13
+H225_STATUS_INQUIRY	10
+running_superuser	false
+ENC_WINDOWS_1250	42
+loadfile	function: 00007FFFED143D20
+assert	function: 00007FF84E604DB0
+ENC_WINDOWS_1251	60
+MENU_TELEPHONY_ANSI	9
+ENC_ETSI_TS_102_221_ANNEX_A	78
+ENC_BOM	536870912
+TvbRange	{table}
+format_date	function: 00007FFFED1438B0
+ENC_TIME_TIMEVAL	16
+reload	function: 00007FFFED12F970
+PI_CHECKSUM	16777216
+PI_SECURITY	167772160
+deregister_filehandler	function: 00007FFFED12A230
+ENC_SEP_SPACE	1048576
+ENC_VARINT_PROTOBUF	2
+MENU_STAT_CONVERSATION_LIST	4
+H225_PROGRESS	7
+h225_msg_type	{table}
+rawequal	function: 00007FF84E6044C0
+PI_SEVERITY_MASK	15728640
+ENC_STRING	50331648
+ENC_UCS_2	6
+ENC_ZIGBEE	1073741824
+MENU_STAT_TELEPHONY_MTP3	12
+expert	{table}
+PI_RESPONSE_CODE	50331648
+get_version	function: 00007FFFED143D00
+ENC_VARINT_QUIC	4
+ENC_VARINT_ZIGZAG	8
+ENC_STR_TIME_MASK	2031616
+ENC_GB18030	80
+ENC_CP855	62
+MENU_PACKET_STAT_UNSORTED	2
+ENC_NA	0
+ENC_DECT_STANDARD_4BITS_TBCD	88
+ENC_TIME_NSECS	40
+all_field_infos	function: 00007FFFED127DD0
+H225_CONNECT	2
+init_routines	{table}
+get_preference	function: 00007FFFED143B00
+MENU_STAT_CONVERSATION	4
+ENC_TIME_RFC_3971	32
+ENC_TIME_SECS_NSECS	0
+H225_ALERTING	3
+ENC_ASCII	0
+PI_DEPRECATED	234881024
+wtap_tsprecs	{table}
+ENC_ISO_8859_13	34
+frametype	{table}
+datafile_path	function: 00007FFFED1229C0
+prefs_changed	{table}
+ENC_CP437	50
+ENC_SEP_NONE	65536
+ENC_ISO_8859_7	22
+PI_REQUEST_CODE	67108864
+MENU_STAT_TELEPHONY_3GPP_UU	11
+ENC_ISO_8859_11	30
+format_time	function: 00007FFFED143960
+ipairs	function: 00007FF84E604AB0
+load	function: 00007FF84E604BD0
+ENC_3GPP_TS_23_038_7BITS	44
+PI_DEBUG	134217728
+H225_NOTIFY	12
+ENC_LITTLE_ENDIAN	-2147483648
+open_capture_file	function: 00007FFFED12F5F0
+ENC_TIME_SECS_USECS	16
+ENC_ISO_8859_10	28
+ENC_3GPP_TS_23_038_7BITS_PACKED	44
+_EPAN	{table}
+ENC_TIME_ZBEE_ZCL	50
+MENU_STAT_TELEPHONY	8
+file_exists	function: 00007FFFED148F60
+ENC_ISO_8859_14	36
+H225_FACILITY	6
+H225_OTHERS	2
+File	{table}
+PI_DECRYPTION	201326592
+ENC_TIME_MSEC_NTP	34
+P2P_DIR_RECV	1
+ENC_BCD_SKIP_FIRST	131072
+ENC_ASCII_7BITS	52
+ENC_TIME_NTP	2
+bit	{table}
+H225_OTHER	13
+MENU_LOG_STAT_UNSORTED	16
+xpcall	function: 00007FF84E604FC0
+ENC_SEP_COLON	131072
+h225_cs_type	{table}
+PI_CHAT	2097152
+ENC_IMF_DATE_TIME	262144
+package	{table}
+register_menu	function: 00007FFFED149770
+ENC_EBCDIC_CP037	56
+ENC_TIME_TIMESPEC	0
+USER_DIR	C:\Users\hayob\AppData\Roaming\Wireshark\
+tostring	function: 00007FF84E605080
+Address	{table}
+string	{table}
+reload_lua_plugins	function: 00007FFFED12F9C0
+PI_MALFORMED	117440512
+ENC_KEYPAD_ABC_TBCD	70
+ENC_HOST_ENDIAN	-2147483648
+PI_NOTE	4194304
+DESEGMENT_ONE_MORE_SEGMENT	268435455
+ENC_MAC_ROMAN	48
+select	function: 00007FF84E604E50
+MENU_LOG_ANALYZE_UNSORTED	15
+ENC_ISO_8859_1	10
+ftypes	{table}
+ENC_TIME_MP4_FILE_SECS	38
+ENC_VARINT_MASK	30
+Field	{table}
+retap_packets	function: 00007FFFED12FA60
+new_dialog	function: 00007FFFED12F240
+ENC_T61	54
+register_stat_cmd_arg	function: 00007FFFED143DD0
+MENU_STAT_TELEPHONY_SCTP	13
+wtap_pcapng_file_type_subtype	function: 00007FFFED144480
+apply_filter	function: 00007FFFED12EE40
+PI_INTERFACE	268435456
+Tvb	{table}
+next	function: 00007FF84E604980
+ENC_RFC_1123	262144
+_WTAP	{table}
+gui_enabled	function: 00007FFFED12F200
+MENU_STAT_GENERIC	3
+PI_PROTOCOL	150994944
+ProtoExpert	{table}
+print	function: 00007FFFED148D90
+get_color_filter_slot	function: 00007FFFED12F100
+wtap_file_type_subtype_description	function: 00007FFFED144330
+ENC_ISO_8859_16	40
+MENU_STAT_ENDPOINT_LIST	5
+ENC_TIME_SECS_NTP	24
+ENC_BIG_ENDIAN	0
+os	{table}
+tonumber	function: 00007FF84E604160
+require	function: 0000013C595E6BC0
+wtap_pcap_file_type_subtype	function: 00007FFFED144420
+ENC_TIME_MIP6	36
+NSTime	{table}
+ENC_UTF_8	2
+MENU_STAT_RESPONSE	6
+TreeItem	{table}
+set_plugin_info	function: 00007FFFED143F60
+error	function: 00007FF84E6042E0
+PI_REASSEMBLE	100663296
+PI_COMMENTS_GROUP	184549376
+ByteArray	{table}
+MENU_PACKET_ANALYZE_UNSORTED	0
+ENC_CHARENCODING_MASK	65534
+wtap_name_to_file_type_subtype	function: 00007FFFED1443D0
+ENC_TIME_TOD	4
+ENC_TIME_USECS	48
+utf8	{table}
+typeof	function: 00007FFFED149740
+rawlen	function: 00007FF84E604520
+print_globals	function: 0000013C6FDFC9B0
+persconffile_path	function: 00007FFFED122960
+PI_ERROR	8388608
+MENU_ANALYZE_CONVERSATION	1
+MENU_STAT_TELEPHONY_ANSI	9
+MENU_STAT_TELEPHONY_GSM	10
+copy_to_clipboard	function: 00007FFFED12F070
+ENC_TIME_NTP_BASE_ZERO	8
+Dumper	{table}
+wtap_filetypes	{table}
+DATA_DIR	C:\Program Files\Wireshark\
+GUI_ENABLED	true
+PI_COMMENT	1048576
+wtap_presence_flags	{table}
+ENC_BCD_DIGITS_0_9	68
+wtap_comments	{table}
+MENU_TOOLS_UNSORTED	14
+MENU_TELEPHONY_UNSORTED	8
+ProgDlg	{table}
+MENU_TELEPHONY_GSM	10
+MENU_TELEPHONY_MTP3	12
+ENC_SEP_DOT	524288
+MENU_TELEPHONY_3GPP_UU	11
+MENU_STAT_RSERPOOL	7
+PI_WARN	6291456
+apply_preferences	function: 00007FFFED143750
+io	{table}
+ENC_TIME_CLASSIC_MAC_OS_SECS	38
+PI_ASSUMPTION	218103808
+report_failure	function: 00007FFFED143E90
+reload_packets	function: 00007FFFED12FA10
+ENC_EBCDIC	46
+ENC_ISO_646_BASIC	66
+Int64	{table}
+Proto	{table}
+Dir	{table}
+ENC_STR_NUM	16777216
+browser_open_url	function: 00007FFFED12EEF0
+ENC_TIME_RTPS	8
+ENC_ISO_8859_2	12
+ENC_STR_HEX	33554432
+wtap_pcap_nsec_file_type_subtype	function: 00007FFFED144450
+ENC_ISO_8859_4	16
+setmetatable	function: 00007FF84E6043F0
+ENC_ISO_8859_15	38
+UInt64	{table}
+ENC_ISO_8859_3	14
+FrameInfo	{table}
+reset_preference	function: 00007FFFED143EC0
+wtap_file_type_subtype_name	function: 00007FFFED144380
+pairs	function: 00007FF84E6049F0
+rawget	function: 00007FF84E604590
+ENC_BCD_ODD_NUM_DIG	65536
+ENC_ISO_8601_DATE	65536
+PI_RECEIVE	251658240
+wtap_rec_types	{table}
+collectgarbage	function: 00007FF84E604660
+table	{table}
+ENC_NUM_PREF	2097152
+base	{table}
+TextWindow	{table}
+dofile	function: 00007FFFED143800
+ENC_ISO_8601_DATE_TIME	196608
+FrameInfoConst	{table}
+debug	{table}
+Dissector	{table}
+ProtoField	{table}
+browser_open_data_file	function: 00007FFFED12EE90
+_G	{table}
+ENC_DECT_STANDARD_8BITS	86
+ENC_SEP_MASK	2031616
+rex_pcre2	{table}
+ENC_SEP_DASH	262144
+PI_DISSECTOR_BUG	285212672
+register_packet_menu	function: 00007FFFED12F870
+register_postdissector	function: 00007FFFED139AB0
+ENC_ANTI_HOST_ENDIAN	0
+type	function: 00007FF84E604910
+H225_CS	1
+Listener	{table}
+ENC_CP866	64
+ENC_EUC_KR	82
+ENC_UCS_4	8
+PseudoHeader	{table}
+DissectorTable	{table}
+P2P_DIR_UNKNOWN	-1
+Column	{table}
+H225_INFORMATION	4
+ENC_3GPP_TS_23_038_7BITS_UNPACKED	76
+ENC_APN_STR	84
+H225_CALL_PROCEDING	1
+MENU_ANALYZE_UNSORTED	0
+PI_GROUP_MASK	-16777216
+dissect_tcp_pdus	function: 00007FFFED1396D0
+set_preference	function: 00007FFFED144020
+warn	function: 00007FF84E604090
+ENC_EBCDIC_CP500	96
+H225_RAS	0
+ENC_STR_MASK	65534
+rawset	function: 00007FF84E6045F0
+H225_SETUP_ACK	11
+ENC_TIME_SECS	18
+set_color_filter_slot	function: 00007FFFED12FAB0
+ENC_ISO_8859_9	26
+redissect_packets	function: 00007FFFED12F6F0
+ENC_UTF_16	4
+ENC_ISO_646_IRV	0
+H225_RELEASE_COMPLET	5
+ENC_KEYPAD_BC_TBCD	72
+register_filehandler	function: 00007FFFED12BFB0
+H225_EMPTY	8

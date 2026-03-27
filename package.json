@@ -1,0 +1,31 @@
+{
+  "name": "home-net",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsc && node ./dist/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.16.1",
+  "dependencies": {
+    "@types/bonjour": "^3.5.13",
+    "@types/node": "^24.4.0",
+    "bonjour": "^3.5.0",
+    "dnssd": "^0.4.1",
+    "mdns": "^2.7.2",
+    "node-dns-sd": "^1.0.1",
+    "node-ssdp": "^4.0.1",
+    "ping": "^0.4.4",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "devDependencies": {
+    "@types/dnssd": "^0.4.5",
+    "@types/mdns": "^0.0.38",
+    "@types/ping": "^0.4.4"
+  }
+}
